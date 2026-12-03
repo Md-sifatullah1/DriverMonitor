@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Environment variables
+.env
+
+# Downloaded models
+models/*.task
+models/*.part
+
+# Local data and recordings
+datasets/
+recordings/
+results/
+session.csv
