@@ -291,3 +291,15 @@ Videos are classified according to whether the selected alert level is reached a
 This project is intended for learning purposes. It is not a certified driver monitoring or automotive safety system.
 
 Test the application while parked or using recorded video. Never rely on it as a substitute for driver attention, if you love life 🐸.
+
+
+## Demonstration
+
+DriverMonitor uses facial landmarks and eye aspect ratio (EAR)
+to monitor eye closure and assess driver attention.
+
+| Eyes Open | Eyes Closed |
+| :---: | :---: |
+| ![Eyes open](assets/demo/eyes-open.png) | ![Eyes closed](assets/demo/eyes-closed.png) |
+
+Screenshots captured during application testing with prerecorded footage.
