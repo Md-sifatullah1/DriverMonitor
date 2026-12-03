@@ -303,3 +303,8 @@ to monitor eye closure and assess driver attention.
 | ![Eyes open](assets/demo/eyes-open.png) | ![Eyes closed](assets/demo/eyes-closed.png) |
 
 Screenshots captured during application testing with prerecorded footage.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
