@@ -1,5 +1,7 @@
 # Driver Attention Monitor
 
+[![CI](https://github.com/Md-sifatullah1/DriverMonitor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Md-sifatullah1/DriverMonitor/actions/workflows/ci.yml)
+
 A computer vision application for real-time driver drowsiness and distraction detection using facial landmarks, eye closure, yawning and head pose estimation.
 
 Built with Python, OpenCV and MediaPipe, the application processes webcam feeds and recorded videos, providing visual and audible alerts when predefined detection thresholds are exceeded.
